@@ -1,6 +1,6 @@
 <div align="center">
 
-# Olá, eu sou o João Reis 👋
+# João Reis 👋
 
 **Suporte Técnico N2 · Infraestrutura de TI** — GLPI · Active Directory · Windows Server · Redes
 
